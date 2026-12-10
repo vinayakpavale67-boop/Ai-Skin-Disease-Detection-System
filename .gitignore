@@ -1,0 +1,9 @@
+venv/
+.venv/
+node_modules/
+__pycache__/
+.vscode/
+backend/dataset/
+frontend_old/
+.env
+
