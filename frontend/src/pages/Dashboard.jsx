@@ -85,7 +85,7 @@ function Dashboard({ user, onLogout }) {
     const formData = new FormData();
     formData.append("file", selectedFile);
     try {
-      const response = await fetch("http://127.0.0.1:8000/predict", { method: "POST", body: formData });
+      const response = await fetch("https://ai-skin-disease-detection-system-lu8n.onrender.com/predict", { method: "POST", body: formData });
       if (!response.ok) throw new Error("Prediction failed.");
       const data = await response.json();
       setResult(data);
